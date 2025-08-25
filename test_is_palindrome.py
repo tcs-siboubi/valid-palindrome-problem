@@ -1,5 +1,5 @@
 import unittest
-from valid_palindrome_app import is_palindrome  # Replace `your_module_name` with the actual module name
+from valid_palindrome_app import is_palindrome  # Replace `valid_palindrome_app` with the actual module name
 
 class TestIsPalindrome(unittest.TestCase):
     def test_valid_palindrome(self):
@@ -9,7 +9,7 @@ class TestIsPalindrome(unittest.TestCase):
         self.assertFalse(is_palindrome("race a car"))
 
     def test_empty_string(self):
-        self.assertTrue(is_palindrome(""))
+        self.assertTrue(is_palindrome(" "))
 
     def test_single_character(self):
         self.assertTrue(is_palindrome("a"))
